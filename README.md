@@ -1,3 +1,4 @@
+[![Actions Status](https://github.com/karupanerura/Queue-Gearman/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/Queue-Gearman/actions)
 # NAME
 
 Queue::Gearman - Queue like low-level interface for Gearman.
